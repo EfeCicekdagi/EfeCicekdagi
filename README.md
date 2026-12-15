@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://efecicekdagi.github.io/Efe-Cicekdagi-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0077b6?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/efe-%C3%A7i%C3%A7ekda%C4%9F%C4%B1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="linkedin.com/in/efe-cicekdagi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:efe.cicekdagi.contact@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=EfeCicekdagi&style=for-the-badge&color=0077b6&label=PROFILE+VIEWS"/>
 </p>
