@@ -1,9 +1,9 @@
 <!-- Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Efe+%F0%9F%91%8B;Data+Science+%26+AI+Engineering;Machine+Learning+%E2%80%A2+Computer+Vision+%E2%80%A2+NLP;LLMs%2C+RAG+%26+Agent+Systems;Data+Engineering+on+Databricks+%26+Spark" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Efe+%F0%9F%91%8B;Data+Science+%26+AI+Engineering;Machine+Learning+%E2%80%A2+Computer+Vision+%E2%80%A2+NLP;LLMs+%26+Agent+Systems;Data+Engineering+on+Databricks+%26+Spark" alt="Typing SVG" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=620&lines=Computer+Engineering+%40+Ege+University;Building+end-to-end+AI+systems;Machine+Learning+%E2%80%A2+Computer+Vision+%E2%80%A2+NLP;LLMs%2C+RAG+%26+Agent+Systems;Data+Engineering+on+Databricks+%26+Spark" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=620&lines=Computer+Engineering+%40+Ege+University;Building+end-to-end+AI+systems;Machine+Learning+%E2%80%A2+Computer+Vision+%E2%80%A2+NLP;LLMs+%26+Agent+Systems;Data+Engineering+on+Databricks+%26+Spark" alt="Typing SVG" />
   </a>
 </p>
 
@@ -40,7 +40,7 @@ Final-year Computer Engineering student at **Ege University** (English-medium, g
 | Area | Tools |
 |---|---|
 | 🤖 **AI / ML** | PyTorch · TensorFlow · scikit-learn · Sentence Transformers · YOLOv11 · MediaPipe |
-| 🧠 **NLP & LLMs** | Embeddings · Cross-encoder rerankers · RAG · Prompting |
+| 🧠 **NLP & LLMs** | Embeddings · Cross-encoder rerankers · Prompting |
 | 🗄️ **Data Engineering** | Databricks · PySpark · Spark SQL · Medallion Architecture · Informatica PowerCenter |
 | 🧮 **Databases** | PostgreSQL · pgvector · Oracle · PL/SQL |
 | ⚙️ **Backend & Tools** | FastAPI · Docker · Git · Postman |
